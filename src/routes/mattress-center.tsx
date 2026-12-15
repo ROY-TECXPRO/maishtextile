@@ -105,7 +105,7 @@ function Mattress() {
             muted
             loop
             playsInline
-            preload="metadata"
+            preload="none"
             poster="/mattress.webp"
             className="absolute inset-0 h-full w-full object-cover object-center"
             aria-hidden="true"
